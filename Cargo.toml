@@ -1,0 +1,16 @@
+[package]
+name = "aether"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+axum = "0.8.9"
+blake3 = "1.8.9"
+fs2 = "0.4.3"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version = "1.54.1", features = ["full"] }
+walkdir = "3.1.0"

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0d12">
+    <meta name="description" content="AETHER — gestionnaire local de fichiers et de stockage">
+    <title>AETHER — File Engine</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="AETHER — accueil" data-page="dashboard">
+          <span class="brand-mark"><span></span><span></span><span></span></span>
+          <span class="brand-name">AETHER<span class="brand-subtitle">FILE ENGINE</span></span>
+        </a>
+
+        <div class="nav-label">ESPACE DE TRAVAIL</div>
+        <nav class="main-nav" aria-label="Navigation principale">
+          <button class="nav-item active" data-page="dashboard"><span class="nav-icon">⌂</span>Vue d’ensemble</button>
+          <button class="nav-item" data-page="explorer"><span class="nav-icon">▤</span>Explorateur</button>
+          <button class="nav-item" data-page="storage"><span class="nav-icon">◫</span>Stockage</button>
+          <button class="nav-item" data-page="assistant"><span class="nav-icon">✳</span>Assistant IA</button>
+          <button class="nav-item" data-page="duplicates"><span class="nav-icon">≋</span>Doublons</button>
+        </nav>
+
+        <div class="nav-label nav-label-spaced">SYSTÈME</div>
+        <nav class="main-nav" aria-label="Navigation système">
+          <button class="nav-item" data-page="devices"><span class="nav-icon">▣</span>Appareils</button>
+          <button class="nav-item" data-page="history"><span class="nav-icon">◷</span>Historique</button>
+          <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span>Paramètres</button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="connection-card">
+            <span class="status-dot"></span>
+            <div><strong>Moteur local</strong><small>Connexion sécurisée</small></div>
+            <span class="connection-check">✓</span>
+          </div>
+          <div class="sidebar-version">AETHER <span>0.2.0</span></div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="mobile-brand"><span class="brand-mark"><span></span><span></span><span></span></span>AETHER</div>
+          <div class="breadcrumbs"><span>Espace de travail</span><span class="crumb-separator">/</span><strong id="page-crumb">Vue d’ensemble</strong></div>
+          <div class="topbar-actions">
+            <label class="global-search">
+              <span class="search-icon">⌕</span>
+              <input id="global-search" type="search" placeholder="Rechercher un fichier…" autocomplete="off">
+              <kbd>↵</kbd>
+            </label>
+            <span class="top-status"><span class="status-dot"></span><span>En local</span></span>
+            <button class="avatar" aria-label="Profil local">A</button>
+          </div>
+        </header>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+        <section id="page-content" class="page-content" aria-live="polite">
+          <div class="loading-state"><span class="spinner"></span>Connexion au moteur AETHER…</div>
+        </section>
+      </main>
+    </div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

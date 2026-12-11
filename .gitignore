@@ -1,0 +1,7 @@
+/target/
+/data/*
+/logs/*
+.env
+*.db
+*.db-shm
+*.db-wal
